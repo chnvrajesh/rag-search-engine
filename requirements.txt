@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+streamlit
+sentence-transformers
+pydantic
+pypdf
+python-dotenv
+dotenv
+chromadb
+langchain
+langchain-core
+langchain-community
+langchain-groq
+langchain-openai
+python-multipart
+unstructured
+python-docx
